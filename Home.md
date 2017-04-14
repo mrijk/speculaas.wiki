@@ -1,4 +1,4 @@
-Welcome to the nodespec wiki!
+Welcome to the Speculaas wiki!
 
 NodeJS implementation of clojure.spec
 
