@@ -1,7 +1,10 @@
 ### v0.1.3
 * implemented ```isSpec``` method (clojure.spec: ```spec?```)
+* mapped ```every``` to ```collOf``` (for now)
+* mapped ```everyKv``` to ```mapOf``` (for now)
 * implemented generator for ```and``` spec
-* improved test coverage
+* improved test coverage to 99 %
+* minor code cleanup
 ### v0.1.2
 * ```def``` now returns the generated spec
 * ```def``` now also accepts an object as spec
