@@ -1,5 +1,6 @@
 ### v0.2.0
 * implemented ```registry``` method
+* implemented ```unform``` method
 ### v0.1.3
 * implemented ```isSpec``` method (clojure.spec: ```spec?```)
 * mapped ```every``` to ```collOf``` (for now)
