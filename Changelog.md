@@ -1,3 +1,7 @@
+### v0.3.0 (development)
+*
+*
+*
 ### v0.2.0
 * implemented ```registry``` method
 * implemented ```unform``` method
