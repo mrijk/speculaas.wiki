@@ -1,7 +1,7 @@
 ### v0.3.0 (development)
-* implemented ```isntIn``` method
-* implemented ```isInstInRange``` method
-*
+* implemented ```isntIn```
+* implemented ```isInstInRange```
+* implemented ```spec```
 ### v0.2.0
 * implemented ```registry``` method
 * implemented ```unform``` method
