@@ -1,6 +1,6 @@
 ### v0.3.0 (development)
-*
-*
+* implemented ```isntIn``` method
+* implemented ```isInstInRange``` method
 *
 ### v0.2.0
 * implemented ```registry``` method
