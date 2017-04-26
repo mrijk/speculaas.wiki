@@ -1,7 +1,8 @@
 ### v0.3.0 (development)
-* implemented ```isntIn```
+* implemented ```instIn```
 * implemented ```isInstInRange```
 * implemented ```spec```
+* implemented ```withGen```
 * improved documentation
 ### v0.2.0
 * implemented ```registry``` method
