@@ -1,3 +1,7 @@
+### v0.4.0 (development)
+*
+*
+*
 ### v0.3.0
 * implemented ```instIn```
 * implemented ```isInstInRange```
