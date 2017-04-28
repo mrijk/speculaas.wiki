@@ -1,5 +1,5 @@
 ### v0.4.0 (development)
-*
+* implemented optional keys in ```keys``` generator
 *
 *
 ### v0.3.0
