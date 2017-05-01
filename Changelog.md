@@ -2,6 +2,7 @@
 * implemented optional keys in ```keys``` generator
 * implemented ```isRegex``` method (clojure.spec: ```regex?```)
 * implemented ```conformer``` method
+* migrated to testcheck 1.0.0-rc.0
 * improved documentation
 ### v0.3.0
 * implemented ```instIn```
