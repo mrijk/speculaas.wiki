@@ -1,7 +1,7 @@
 ### v0.4.0 (development)
 * implemented optional keys in ```keys``` generator
 * implemented ```isRegex``` method (clojure.spec: ```regex?```)
-*
+* improved documentation
 ### v0.3.0
 * implemented ```instIn```
 * implemented ```isInstInRange```
