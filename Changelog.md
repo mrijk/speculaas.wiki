@@ -1,7 +1,7 @@
 ### v0.5.0 (development)
-*
-*
-*
+* implemented missing generator for array
+* new example (Living the lean startup with clojure.spec) converted to Speculaas
+* fixes for several bugs found by adding new example
 ### v0.4.0
 * implemented optional keys in ```keys``` generator
 * implemented ```isRegex``` method (clojure.spec: ```regex?```)
