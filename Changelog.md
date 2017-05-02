@@ -1,4 +1,4 @@
-### v0.4.0 (development)
+### v0.4.0
 * implemented optional keys in ```keys``` generator
 * implemented ```isRegex``` method (clojure.spec: ```regex?```)
 * implemented ```conformer``` method
