@@ -1,6 +1,7 @@
 ### v0.5.0 (development)
 * implemented missing generator for array
-* implemented multiSpec (clojure.spec: ```multi-spec```)
+* implemented ```multiSpec``` (clojure.spec: ```multi-spec```)
+* implemented ```conformKeys``` option for ```mapOf```
 * new example (Living the lean startup with clojure.spec) converted to Speculaas
 * fixes for several bugs found by adding new example
 ### v0.4.0
