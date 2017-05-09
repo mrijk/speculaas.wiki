@@ -1,4 +1,4 @@
-### v0.5.0 (development)
+### v0.5.0 (Released: May 9, 2017)
 * implemented missing generator for array
 * implemented ```multiSpec``` (clojure.spec: ```multi-spec```)
 * implemented ```conformKeys``` option for ```mapOf```
