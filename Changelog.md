@@ -1,5 +1,5 @@
 ### v0.6.0 (Development)
-*
+* new example (SET game with clojure.spec) converted to Speculaas
 *
 *
 ### v0.5.0 (Released: May 9, 2017)
