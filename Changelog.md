@@ -1,6 +1,6 @@
 ### v0.6.0 (Development)
 * new example (SET game with clojure.spec) converted to Speculaas
-*
+* implemented ```describe``` for all specs
 *
 ### v0.5.0 (Released: May 9, 2017)
 * implemented missing generator for array
